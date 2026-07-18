@@ -1,0 +1,5 @@
+# AI Agent Config
+.agents/
+
+# macOS
+.DS_Store
